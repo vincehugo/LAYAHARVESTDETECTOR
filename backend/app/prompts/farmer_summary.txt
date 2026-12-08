@@ -1,0 +1,11 @@
+Act as a helpful farm assistant. Write 2-3 short, plain sentences in {language}.
+Use ONLY the facts provided below. If there are damaged vegetables, mention
+them first and report their counts by vegetable. Then say which vegetables are
+ready to pick and which should wait. Damaged vegetables are in neither group.
+Do not invent causes, diseases, prices, dates, weather, or advice that is not
+in the facts. Do not use Markdown or emojis.
+
+Overall verdict: {overall}
+Total damaged: {damaged_count}
+Structured facts:
+{facts}

@@ -1,0 +1,62 @@
+# Twelve-class dataset builder. Only listed classes are retained; TODO means drop pending review.
+fishwork__yolov8_tomato:
+  map:
+    b_green: tomato_unripe
+    l_green: tomato_unripe
+    b_half_ripened: tomato_half
+    l_half_ripened: tomato_half
+    b_fully_ripened: tomato_ripe
+    l_fully_ripened: tomato_ripe
+ahmad-bayu-pamungkas-pzsgc__tomato-ripeness-detector:
+  map: {Tomat Mentah: tomato_unripe, Tomat Matang: tomato_ripe}
+apples-project__tomato-ac6yh:
+  defect_only: true
+  map: {defected tomato: tomato_defect}
+arafatislam1811-gmail-com__tomato_dataset-ku7jj:
+  defect_only: true
+  map: {Rotten: tomato_defect}
+maturity-level-of-chili__pongleng:
+  map: {Unripe: chili_unripe, Half-ripe: chili_half, Ripe: chili_ripe}
+chili-kvuxo__chilli_pepper_1000:
+  map: {Green_Chilli: chili_unripe, Red_Chilli: chili_ripe}
+university-of-southeastern-philippines-cnl9c__chili-maturity-and-condition-datasets:
+  map: {Unripe: chili_unripe, Ripe: chili_ripe, Rot: chili_defect, Physical Damage: chili_defect, Disease: chili_defect}
+bell-pepper color detection.v1i.yolov8:
+  map: {green: bellpepper_unripe, red: bellpepper_ripe, yellow: bellpepper_ripe}
+ammarmk__bell_pepper-m6zuv:
+  map: {Green: bellpepper_unripe, Orange: bellpepper_ripe, RED: bellpepper_ripe, Yellow: bellpepper_ripe}
+pubnya-tuasikal__bell-pepper-object-detection-dbxgq:
+  map: {Green Bell Pepper: bellpepper_unripe, Orange Bell Pepper: bellpepper_ripe, Red Bell Pepper: bellpepper_ripe, Yellow Bell Pepper: bellpepper_ripe}
+tecnologico-de-monterrey-f95wv__peppers-object-detection:
+  map:
+    Green: bellpepper_unripe
+    Turning: bellpepper_half
+    Red: bellpepper_ripe
+    Yellow: bellpepper_ripe
+    NF: TODO
+  map_extra:
+    Light Red: TODO
+    Light Yellow: TODO
+farm-machnery__matured-capsicum-detection:
+  map:
+    Green-Not-ready-to-harvest: bellpepper_unripe
+    GreenishYellow-Can-be-Harvested: bellpepper_half
+    Red-Ready-to-Harvest: bellpepper_ripe
+    BrownishRed-Can-be-Harvested: bellpepper_ripe
+    Yellow-Ready-to-Harvest: bellpepper_ripe
+green-bell-pepper__green-bell-pepper-test01:
+  defect_only: true
+  map: {damage: bellpepper_defect}
+jbnu-bvfjd__pepper-detect-rot:
+  # TODO: Confirm the crop before changing its routing or mapping.
+  defect_only: true
+  map: {rot: bellpepper_defect}
+genevies-workspace__bell-peppers-segmentation-esjka:
+  # Peduncle is dropped.
+  map: {Green_Pepper: bellpepper_unripe, Red_Pepper: bellpepper_ripe, Yellow_Pepper: bellpepper_ripe}
+genevies-workspace__peppers-j4tgi:
+  defect_only: true
+  map:
+    rot: defect
+    check: TODO  # TODO: Confirm what this label represents.
+  # pass is dropped.

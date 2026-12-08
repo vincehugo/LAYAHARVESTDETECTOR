@@ -1,0 +1,55 @@
+# Enabled projects use the newest exportable version unless version is set.
+- {workspace: fishwork, project: yolov8_tomato}
+- {workspace: ahmad-bayu-pamungkas-pzsgc, project: tomato-ripeness-detector}
+- workspace: tomatoes-dectection-riped
+  project: tomato_yolov8
+  enabled: false
+  reason: Duplicate of fishwork/yolov8_tomato.
+- {workspace: maturity-level-of-chili, project: pongleng}
+- {workspace: chili-kvuxo, project: chilli_pepper_1000}
+- workspace: donis-workspace-f0pfz
+  project: chilli-object-detection
+  enabled: false
+  reason: Excluded legacy source.
+- workspace: universitas-padjadjaran
+  project: chili-object-detection
+  enabled: false
+  reason: No ripeness classes.
+- workspace: shravni15
+  project: bell-pepper-color-detection-wqkph
+  folder: bell-pepper color detection.v1i.yolov8
+- {workspace: ammarmk, project: bell_pepper-m6zuv}
+- {workspace: pubnya-tuasikal, project: bell-pepper-object-detection-dbxgq}
+- {workspace: fdfrost6, project: bell-peppers-segmentation-esjka, task: segmentation}
+- {workspace: university-of-southeastern-philippines-cnl9c, project: chili-maturity-and-condition-datasets}
+- {workspace: apples-project, project: tomato-ac6yh}
+- {workspace: arafatislam1811-gmail-com, project: tomato_dataset-ku7jj}
+- workspace: comps-workspace-zzgcg
+  project: damaged-tomatoes
+  enabled: false
+  reason: Tomato damage is covered by the apples-project and arafatislam1811 exports.
+- workspace: comps-workspace-zzgcg
+  project: damaged-tomatoes2
+  enabled: false
+  reason: Tomato damage is covered by the apples-project and arafatislam1811 exports.
+- workspace: tomatoproject-sshvc
+  project: tomato_defect_detection
+  enabled: false
+  reason: Tomato damage is covered by the apples-project and arafatislam1811 exports.
+- {workspace: green-bell-pepper, project: green-bell-pepper-test01}
+- {workspace: deluxeviper, project: peppers-j4tgi}
+
+# Manually provided forks. The export's project slug differs from its local folder.
+- workspace: genevies-workspace
+  project: peppers-j4tgi-lgl0e
+  folder: genevies-workspace__peppers-j4tgi
+  manually_provided: true
+- workspace: genevies-workspace
+  project: bell-peppers-segmentation-esjka-byln9
+  folder: genevies-workspace__bell-peppers-segmentation-esjka
+  task: segmentation
+  manually_provided: true
+
+- {workspace: jbnu-bvfjd, project: pepper-detect-rot}
+- {workspace: tecnologico-de-monterrey-f95wv, project: peppers-object-detection}
+- {workspace: farm-machnery, project: matured-capsicum-detection}

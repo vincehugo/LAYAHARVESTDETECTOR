@@ -1,0 +1,74 @@
+# Legacy nine-class mapping for ml/scripts/merge.py.
+fishwork__yolov8_tomato:
+  veggie: tomato
+  map:
+    b_green: tomato_unripe
+    l_green: tomato_unripe
+    b_half_ripened: tomato_unripe
+    l_half_ripened: tomato_unripe
+    b_fully_ripened: tomato_ripe
+    l_fully_ripened: tomato_ripe
+ahmad-bayu-pamungkas-pzsgc__tomato-ripeness-detector:
+  veggie: tomato
+  map: {Tomat Mentah: tomato_unripe, Tomat Matang: tomato_ripe}
+maturity-level-of-chili__pongleng:
+  veggie: chili
+  map: {Unripe: chili_unripe, Half-ripe: chili_unripe, Ripe: chili_ripe}
+chili-kvuxo__chilli_pepper_1000:
+  veggie: chili
+  map: {Green_Chilli: chili_unripe, Red_Chilli: chili_ripe}
+bell-pepper color detection.v1i.yolov8:
+  veggie: pepper
+  map: {green: pepper_unripe, red: pepper_ripe, yellow: pepper_ripe}
+ammarmk__bell_pepper-m6zuv:
+  veggie: pepper
+  map: {Green: pepper_unripe, RED: pepper_ripe, Yellow: pepper_ripe, Orange: pepper_ripe}
+  reject: [Bell Pepper]
+pubnya-tuasikal__bell-pepper-object-detection-dbxgq:
+  veggie: pepper
+  map: {Green Bell Pepper: pepper_unripe, Red Bell Pepper: pepper_ripe, Yellow Bell Pepper: pepper_ripe, Orange Bell Pepper: pepper_ripe}
+fdfrost6__bell-peppers-segmentation-esjka:
+  veggie: pepper
+  map: {Green_Pepper: pepper_unripe, Red_Pepper: pepper_ripe, Yellow_Pepper: pepper_ripe}
+  drop: [Peduncle]
+university-of-southeastern-philippines-cnl9c__chili-maturity-and-condition-datasets:
+  veggie: chili
+  map: {Ripe: chili_ripe, Unripe: chili_unripe, Disease: chili_damaged, Physical Damage: chili_damaged, Rot: chili_damaged}
+apples-project__tomato-ac6yh:
+  veggie: tomato
+  map: {defected tomato: tomato_damaged}
+  reject: [tomato]
+arafatislam1811-gmail-com__tomato_dataset-ku7jj:
+  veggie: tomato
+  map: {Rotten: tomato_damaged}
+  reject: [Fresh]
+comps-workspace-zzgcg__damaged-tomatoes:
+  veggie: tomato
+  auto_damaged: tomato
+comps-workspace-zzgcg__damaged-tomatoes2:
+  veggie: tomato
+  auto_damaged: tomato
+tomatoproject-sshvc__tomato_defect_detection:
+  enabled: false  # Unknown defect class meanings; review annotations.
+  veggie: tomato
+  reason: defect class meanings need manual review
+green-bell-pepper__green-bell-pepper-test01:
+  enabled: false  # Unknown class meanings; review color and damage labels.
+  veggie: pepper
+  reason: color and damage label meanings need manual review
+deluxeviper__peppers-j4tgi:
+  enabled: false  # Unknown pepper type; confirm bell pepper versus chili.
+  veggie: pepper
+  reason: vegetable type needs confirmation
+tomatoes-dectection-riped__tomato_yolov8:
+  veggie: tomato
+  enabled: false
+  reason: duplicate of fishwork
+universitas-padjadjaran__chili-object-detection:
+  veggie: chili
+  enabled: false
+  reason: no ripeness classes
+donis-workspace-f0pfz__chilli-object-detection:
+  veggie: chili
+  enabled: false
+  reason: excluded legacy source

@@ -1,0 +1,10 @@
+names:
+  0: tomato_unripe
+  1: tomato_ripe
+  2: chili_unripe
+  3: chili_ripe
+  4: pepper_unripe
+  5: pepper_ripe
+  6: tomato_damaged
+  7: chili_damaged
+  8: pepper_damaged

@@ -1,0 +1,11 @@
+﻿import ReactDOM from "react-dom/client";
+import "@fontsource/barlow/latin-400.css";
+import "@fontsource/barlow/latin-600.css";
+import "@fontsource/barlow-semi-condensed/latin-600.css";
+import "@fontsource/barlow-semi-condensed/latin-700.css";
+import App from "./App";
+import { OutlineReview } from "./components/OutlineReview";
+import "./styles/main.css";
+const view = new URLSearchParams(window.location.search).get("view");
+const showOutlines = view === "outlines";
+ReactDOM.createRoot(document.getElementById("root")!).render(showOutlines ? <OutlineReview /> : <App />);

@@ -1,0 +1,7 @@
+# Training settings documented here and applied in train_colab.ipynb.
+model: yolov8n.pt
+epochs: 60
+imgsz: 640
+batch: 16
+patience: 15
+run_name: v1
